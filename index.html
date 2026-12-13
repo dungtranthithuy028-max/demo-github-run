@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="vi" data-mau="hong">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#07040f">
+  <title>Chúc Mừng Sinh Nhật</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="scene" aria-hidden="true"></canvas>
+
+  <pre id="code" aria-hidden="true"><span class="cl">// happy-birthday.js</span>
+<span class="cl" data-on="swirl">const stars = sky.gather(2000).swirl();</span>
+<span class="cl" data-on="plate">const cake = stars.form("cake", { layers: 3, glow: "neon" });</span>
+<span class="cl" data-on="tier1">cake.layer(1).shine();</span>
+<span class="cl" data-on="tier2">cake.layer(2).shine();</span>
+<span class="cl" data-on="tier3">cake.layer(3).shine();</span>
+<span class="cl" data-on="frosting">cake.frosting.drip({ flavor: "strawberry" });</span>
+<span class="cl" data-on="decor">cake.sprinkle(rainbow); cake.lights.on();</span>
+<span class="cl" data-on="candles">cake.candles = stars.form(age);</span>
+<span class="cl" data-on="flames">await cake.candles.light();</span>
+<span class="cl" data-on="lit">you.makeAWish();   // ✨</span>
+<span class="cl" data-on="celebrate">cake.blowOut() &amp;&amp; party.start("🎉");</span>
+</pre>
+
+  <section id="intro">
+    <svg class="intro-icon" viewBox="0 0 96 96" width="96" height="96" aria-hidden="true">
+      <defs>
+        <g id="g-intro-cake">
+          <path class="s3" d="M16 80 Q48 86 80 80"/>
+          <path class="s1 f1" d="M22 57 Q22 54 26 54 L70 54 Q74 54 74 57 L74 75 Q74 79 70 79 L26 79 Q22 79 22 75 Z"/>
+          <path class="s3" d="M22 61 Q28.5 67 35 61 Q41.5 67 48 61 Q54.5 67 61 61 Q67.5 67 74 61"/>
+          <path class="s2 f2" d="M31 39 Q31 36 35 36 L61 36 Q65 36 65 39 L65 54 L31 54 Z"/>
+          <path class="s1" d="M31 43 Q36.6 48 42.3 43 Q48 48 53.7 43 Q59.4 48 65 43"/>
+          <rect class="s3 f3" x="45" y="23" width="6" height="13" rx="1.5"/>
+          <path class="s4" d="M48 23 L48 19"/>
+          <path class="s4 f4" d="M48 9 C52 13.5 52 19 48 19 C44 19 44 13.5 48 9 Z"/>
+          <path class="s4" d="M31 19 L32 22 L35 23 L32 24 L31 27 L30 24 L27 23 L30 22 Z"/>
+          <path class="s3" d="M66 17 L67 20 L70 21 L67 22 L66 25 L65 22 L62 21 L65 20 Z"/>
+        </g>
+      </defs>
+      <use href="#g-intro-cake" class="halo"/>
+      <use href="#g-intro-cake"/>
+    </svg>
+    <p id="introText"></p>
+    <button id="batDau" type="button"></button>
+  </section>
+
+  <main id="card" aria-live="polite">
+    <svg class="deco-top" viewBox="0 0 420 70" aria-hidden="true">
+      <defs>
+        <g id="g-deco-top">
+          <path class="s2" d="M8 10 Q210 50 412 10"/>
+          <polygon class="s1 f1" points="32.2,14.5 64.6,19.6 44.5,41"/>
+          <polygon class="s3 f3" points="72.6,20.8 105.0,24.6 86.0,47"/>
+          <polygon class="s4 f4" points="113.0,25.4 145.4,28.0 127.5,51"/>
+          <polygon class="s2 f2" points="153.4,28.4 185.8,29.7 168.8,53.5"/>
+          <polygon class="s1 f1" points="193.8,29.9 226.2,29.9 210.0,55"/>
+          <polygon class="s2 f2" points="234.2,29.7 266.6,28.4 251.2,53.5"/>
+          <polygon class="s4 f4" points="274.6,28.0 307.0,25.4 292.5,51"/>
+          <polygon class="s3 f3" points="315.0,24.6 347.4,20.8 334.0,47"/>
+          <polygon class="s1 f1" points="355.4,19.6 387.8,14.5 375.5,41"/>
+          <path class="s4" d="M14 23 L15.4 27.6 L20 29 L15.4 30.4 L14 35 L12.6 30.4 L8 29 L12.6 27.6 Z"/>
+          <path class="s3" d="M22 14 L22.9 16.6 L25.5 17.5 L22.9 18.4 L22 21 L21.1 18.4 L18.5 17.5 L21.1 16.6 Z"/>
+          <path class="s4" d="M406 23 L407.4 27.6 L412 29 L407.4 30.4 L406 35 L404.6 30.4 L400 29 L404.6 27.6 Z"/>
+          <path class="s3" d="M398 14 L398.9 16.6 L401.5 17.5 L398.9 18.4 L398 21 L397.1 18.4 L394.5 17.5 L397.1 16.6 Z"/>
+        </g>
+      </defs>
+      <use href="#g-deco-top" class="halo"/>
+      <use href="#g-deco-top"/>
+    </svg>
+
+    <h1 id="chuLon" data-text=""></h1>
+    <p id="guiToi" class="to"></p>
+    <h2 id="tieuDe"></h2>
+    <div id="loiChuc"></div>
+
+    <svg class="deco-bottom" viewBox="0 0 380 48" aria-hidden="true">
+      <defs>
+        <g id="g-deco-bottom">
+          <!-- 1. Gift box with bow -->
+          <g transform="translate(28,26)">
+            <rect class="s1 f1" x="-11" y="-5" width="22" height="17" rx="2"/>
+            <rect class="s1 f1" x="-12.5" y="-10" width="25" height="5" rx="1.5"/>
+            <path class="s4" d="M0 -10 L0 12 M-11 3 L11 3"/>
+            <path class="s4" d="M0 -10 C-4 -17 -10 -15 -7.5 -10 C-5 -8 -2 -9 0 -10 C2 -9 5 -8 7.5 -10 C10 -15 4 -17 0 -10 Z"/>
+          </g>
+          <!-- 2. Balloon with string -->
+          <g transform="translate(82,24)">
+            <ellipse class="s3 f3" cx="0" cy="-6" rx="10" ry="12"/>
+            <path class="s3" d="M-2.5 6.5 L2.5 6.5 L0 9 Z"/>
+            <path class="s2" d="M0 9 Q-3 13 1 16 Q3 18 0 21"/>
+            <path class="s4" d="M-4 -11 Q-6 -8 -5 -5"/>
+          </g>
+          <!-- 3. Cupcake -->
+          <g transform="translate(136,26)">
+            <path class="s2 f2" d="M-10 0 L-7.5 12 L7.5 12 L10 0 Z"/>
+            <path class="s2" d="M-4 1 L-3 11 M4 1 L3 11"/>
+            <path class="s1 f1" d="M-11.5 0 C-12 -6 -7 -9 -3 -9 C-3 -13 3 -13 3 -9 C7 -9 12 -6 11.5 0 Z"/>
+            <circle class="s4 f4" cx="0" cy="-14" r="2.8"/>
+          </g>
+          <!-- 4. Party hat -->
+          <g transform="translate(190,26)">
+            <path class="s4 f4" d="M0 -14 L11 12 Q0 15 -11 12 Z"/>
+            <path class="s3" d="M-5.5 0 Q0 2 5.5 0 M-8.5 7 Q0 9.5 8.5 7"/>
+            <circle class="s1 f1" cx="0" cy="-16" r="2.8"/>
+          </g>
+          <!-- 5. Star -->
+          <g transform="translate(244,24)">
+            <polygon class="s4 f4" points="0,-14 3.8,-4.5 14,-4 6,2.8 8.8,13 0,7.2 -8.8,13 -6,2.8 -14,-4 -3.8,-4.5"/>
+          </g>
+          <!-- 6. Heart -->
+          <g transform="translate(298,25)">
+            <path class="s1 f1" d="M0 12 C-13 3 -14 -8 -7 -12 C-2.5 -14.5 0 -10 0 -8 C0 -10 2.5 -14.5 7 -12 C14 -8 13 3 0 12 Z"/>
+          </g>
+          <!-- 7. Candle -->
+          <g transform="translate(352,25)">
+            <rect class="s3 f3" x="-4.5" y="-3" width="9" height="16" rx="1.8"/>
+            <path class="s2" d="M-4.5 3 L4.5 0 M-4.5 9 L4.5 6"/>
+            <path class="s4" d="M0 -3 L0 -6"/>
+            <path class="s4 f4" d="M0 -16 C4 -11.5 4 -6 0 -6 C-4 -6 -4 -11.5 0 -16 Z"/>
+          </g>
+        </g>
+      </defs>
+      <use href="#g-deco-bottom" class="halo"/>
+      <use href="#g-deco-bottom"/>
+    </svg>
+  </main>
+
+  <div id="hint" aria-live="polite">
+    <p id="hintText"></p>
+    <div class="hint-btns">
+      <button id="thoiBtn" class="btn" type="button">Thổi nến</button>
+      <button id="micBtn" class="btn" type="button">🎤 Thổi qua micro</button>
+      <button id="thapBtn" class="btn" type="button">Thắp lại nến</button>
+    </div>
+    <div id="micMeter" hidden><i></i></div>
+  </div>
+
+  <div id="wish" role="status"></div>
+
+  <nav id="bar" aria-label="Điều khiển">
+    <button id="replayBtn" class="btn" type="button" title="Xem lại" aria-label="Xem lại">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+      <span class="tx">Xem lại</span>
+    </button>
+    <button id="musicBtn" class="btn" type="button" aria-pressed="false" title="Nhạc" aria-label="Nhạc">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+      <span class="tx">Nhạc</span>
+    </button>
+    <button id="colorBtn" class="btn" type="button" title="Đổi màu" aria-label="Đổi màu">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.7l5.7 5.7a8 8 0 1 1-11.4 0z"/></svg>
+      <span class="tx">Đổi màu</span>
+    </button>
+    <button id="fsBtn" class="btn" type="button" title="Toàn màn hình" aria-label="Toàn màn hình">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M21 8V5a2 2 0 0 0-2-2h-3"/><path d="M3 16v3a2 2 0 0 0 2 2h3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></svg>
+      <span class="tx">Toàn màn hình</span>
+    </button>
+    <button id="editBtn" class="btn" type="button" title="Sửa chữ" aria-label="Sửa chữ">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>
+      <span class="tx">Sửa chữ</span>
+    </button>
+  </nav>
+
+  <aside id="editor" hidden aria-label="Sửa chữ">
+    <form id="editForm">
+      <h3>Sửa chữ trên thiệp</h3>
+      <label>Dòng chữ lớn<input id="fChuLon" type="text" maxlength="40"></label>
+      <label>Gửi tới<input id="fGuiToi" type="text" maxlength="60"></label>
+      <label>Tuổi (để trống nếu không muốn ghi)<input id="fTuoi" type="text" maxlength="3" inputmode="numeric"></label>
+      <label>Tiêu đề<input id="fTieuDe" type="text" maxlength="60"></label>
+      <label>Lời chúc (mỗi dòng một câu)<textarea id="fLoiChuc" rows="5" maxlength="600"></textarea></label>
+      <p id="fGhiChu" class="note">Chữ sửa ở đây chỉ lưu trên trình duyệt này. Muốn đổi hẳn cho người khác xem, hãy sửa file noi-dung.js.</p>
+      <div class="row">
+        <button id="fLuu" class="btn primary" type="submit">Lưu</button>
+        <button id="fMacDinh" class="btn" type="button">Về mặc định</button>
+        <button id="fDong" class="btn" type="button">Đóng</button>
+      </div>
+    </form>
+  </aside>
+
+  <audio id="bgm" loop preload="auto"></audio>
+  <noscript><div class="noscript">Trang này cần bật JavaScript. Nếu bạn dùng iPhone và mở file trực tiếp (từ ứng dụng Tệp, tin nhắn hay file đính kèm) thì iPhone không chạy được: hãy mở bằng đường link https://… trong Safari.</div></noscript>
+
+  <script src="noi-dung.js"></script><script src="banh.js"></script><script src="app.js"></script>
+</body>
+</html>
